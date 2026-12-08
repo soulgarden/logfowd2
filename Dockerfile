@@ -9,7 +9,7 @@ COPY src/ ./src/
 
 RUN cargo build --locked --release
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN adduser -S www-data -G www-data
 
